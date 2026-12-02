@@ -16,3 +16,6 @@ Frontend web application for **CarePulse HMS** (Hospital Management System), bui
 ### 1. Install Dependencies
 ```bash
 npm install
+## المستودع المرتبط (Backend API)
+الواجهة الخلفية للنظام متوفرة في المستودع التالي:
+- [CarePulse HMS Backend](https://github.com/momen-S20/carepulse-hms-backend)
