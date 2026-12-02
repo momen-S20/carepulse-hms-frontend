@@ -1,36 +1,18 @@
-# Hospital Management System (HMS)
+# CarePulse HMS — Frontend
 
-نظام متكامل لإدارة المستشفيات والعيادات مبني بـ **React (TypeScript + Vite)** للواجهة الأمامية و **ASP.NET Core** للواجهة الخلفية (API)، مع واجهة داكنة متجاوبة ودعم كامل للغة العربية (RTL).
+Frontend web application for **CarePulse HMS** (Hospital Management System), built with **React**, **TypeScript**, and **Vite**.
 
-## أبرز المزايا (Key Features)
+## Key Features
+- **Authentication & Demo Mode:** Streamlined login screen (`Login.tsx`) with one-click demo credential filling for quick demonstrations.
+- **Clinical & Operational Modules:** Dashboard overview, patient and appointment workflows, doctor management, and invoice/billing views.
+- **Environment-Driven Configuration:** Uses Vite environment variables (`VITE_API_BASE_URL`, `VITE_DEMO_EMAIL`, `VITE_DEMO_PASSWORD`) for flexible API targeting across environments.
 
-* **إدارة الأطباء والمرضى والمواعيد:** إضافة وتعديل وحذف السجلات وتنظيم المواعيد وحالاتها.
-* **وحدة الفواتير والمدفوعات:**
-  * إصدار فواتير جديدة (مرتبطة بموعد أو مستقلة) مع حساب تلقائي للمتبقي.
-  * تسجيل دفعات جزئية أو سداد كامل مع زر تعبئة المبلغ المتبقي وتحديث فوري لبطاقات الملخص المالي.
-  * تتبع طرق الدفع (**نقدي** / **تطبيق**) وحالات الفواتير (`Unpaid`, `Partial`, `Paid`).
-* **طباعة الإيصالات:** نافذة إيصال عربية احترافية قابلة للطباعة المباشرة تعرض الإجمالي والمدفوع والمتبقي وبيانات المريض والحالة والملاحظات.
-* **البحث والفلترة وتأكيد الحذف:** بحث فوري باسم المريض، تصفية حسب الحالة وطريقة الدفع، ومربع تأكيد حذف لمنع الحذف العشوائي.
-* **حفظ حالة التبويب النشط:** الاحتفاظ بالتبويب المفتوح في لوحة التحكم عبر `localStorage` عند إعادة تحميل الصفحة (`Refresh`).
+## Tech Stack
+- **Framework & Build Tool:** React, TypeScript, Vite
+- **Code Quality:** ESLint / Oxlint
 
-## التقنيات المستخدمة (Tech Stack)
+## Getting Started
 
-* **Frontend:** React, TypeScript, Vite
-* **Backend:** ASP.NET Core Web API, Entity Framework Core, SQL Server
-
-## طريقة التشغيل محلياً (Getting Started)
-
-### 1. تشغيل الـ Backend (ASP.NET Core)
+### 1. Install Dependencies
 ```bash
-cd path/to/HospitalManagmentApi
-dotnet run --urls "http://localhost:5279"
-```
-
-### 2. تشغيل الـ Frontend (React / Vite)
-```bash
-cd path/to/frontend
 npm install
-npm run dev
-```
-
-ثم افتح الرابط الظاهر في الطرفية (عادةً `http://localhost:5173`) في المتصفح.
