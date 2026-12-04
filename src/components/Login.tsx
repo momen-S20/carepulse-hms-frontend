@@ -246,7 +246,7 @@ export default function Login({ onLoginSuccess }: LoginProps) {
               autoComplete="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="admin@hospital.com"
+              placeholder="أدخل البريد الإلكتروني"
               className="hos-login-input"
             />
           </div>
